@@ -1,0 +1,83 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "paymos-charts"
+version = "1.0.0"
+description = "Headless-safe Matplotlib financial charts, exact-Decimal balance and settlement visualizations, and Merchant API v1 client for Paymos (4 stablecoins and gold-backed XAUT across 13 mainnet networks)"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [
+  { name = "Alex Volkov", email = "alex@paymos.io" },
+  { name = "Paymos Labs", email = "support@paymos.io" },
+]
+maintainers = [
+  { name = "Paymos Labs", email = "support@paymos.io" },
+]
+keywords = [
+  "matplotlib",
+  "charts",
+  "visualization",
+  "paymos",
+  "treasury",
+  "payments",
+  "stablecoins",
+  "usdt",
+  "usdc",
+  "xaut",
+  "webhooks",
+  "fintech",
+]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Framework :: Matplotlib",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Financial and Insurance Industry",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Financial",
+  "Topic :: Scientific/Engineering :: Visualization",
+  "Typing :: Typed",
+]
+dependencies = [
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "build>=1.2.1",
+  "twine>=6.1.0",
+]
+
+[project.urls]
+Homepage = "https://paymos.io/docs/server-sdks"
+Documentation = "https://paymos.io/docs/overview"
+Repository = "https://github.com/Paymos-labs/paymos-charts"
+Issues = "https://github.com/Paymos-labs/paymos-charts/issues"
+Changelog = "https://github.com/Paymos-labs/paymos-charts/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["paymos_charts"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+  "/paymos_charts",
+  "/tests",
+  "/README.md",
+  "/CHANGELOG.md",
+  "/LICENSE",
+  "/SECURITY.md",
+  "/pyproject.toml",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"
