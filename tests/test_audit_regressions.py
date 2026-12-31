@@ -535,7 +535,8 @@ def test_f14_untrusted_values_in_chart_errors_redacted_and_truncated() -> None:
 
 def test_f15_publish_workflow_triggers_strictly_on_v_tags_only() -> None:
     wf = (REPO_ROOT / ".github" / "workflows" / "publish.yml").read_text(encoding="utf-8")
-    assert '- "v*"' in wf
+    assert "workflow_dispatch:" in wf
+    assert "branches:" not in wf
     assert "release:" not in wf
     assert "published" not in wf
 

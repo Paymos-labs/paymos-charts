@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "paymos-charts"
-version = "1.0.0"
+version = "1.0.1"
 description = "Headless-safe Matplotlib financial charts, exact-Decimal balance and settlement visualizations, and Merchant API v1 client for Paymos (4 stablecoins and gold-backed XAUT across 13 mainnet networks)"
 readme = "README.md"
 license = "MIT"
