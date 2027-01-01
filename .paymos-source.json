@@ -1,6 +1,6 @@
 {
   "source_repository": "Paymos-labs/paymos",
   "source_path": "plugins/matplotlib-paymos",
-  "source_commit": "55b107c8fa634c47f84fbe5f06aa3cf6197b2093",
-  "version": "1.0.1"
+  "source_commit": "d0b821b77816f90a63f54ddd3b5d2e6b18e6b221",
+  "version": "1.0.2"
 }
